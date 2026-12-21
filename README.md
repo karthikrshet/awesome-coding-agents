@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**54 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**55 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -76,6 +76,7 @@ Layers that add agents, skills, hooks and workflows on top of a coding agent.
 - [claude-code-router](https://github.com/musistudio/claude-code-router) - Route a coding agent across different models.
 - [t3code](https://github.com/pingdotgg/t3code) - Control Claude Code, Codex and more from any computer or phone.
 - [herdr](https://github.com/herdrdev/herdr) - Runtime for running and managing coding agents.
+- [agents](https://github.com/wshobson/agents) - Agents, skills and commands written once and adapted to many coding agents.
 
 **[Back to top](#contents)**
 
