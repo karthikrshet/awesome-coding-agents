@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**58 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**59 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -103,6 +103,7 @@ Help agents understand large codebases without wasting tokens.
 
 - [claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) - Build agents on the same loop that powers Claude Code.
 - [openai-agents-python](https://github.com/openai/openai-agents-python) - Lightweight framework for multi-agent workflows.
+- [agents-cli](https://github.com/google/agents-cli) - CLI and skills that help coding assistants build and deploy agents on Google Cloud.
 
 **[Back to top](#contents)**
 
