@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**49 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**52 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -66,6 +66,7 @@ Layers that add agents, skills, hooks and workflows on top of a coding agent.
 
 - [saarthi](https://github.com/karthikrshet/saarthi) - Harness with 81 agents, 174 skills, 102 commands, hooks and memory for coding agents.
 - [superpowers](https://github.com/obra/superpowers) - Skills framework and methodology for coding agents.
+- [aiskills](https://github.com/karthikrshet/aiskills) - 22 skills that make Claude Code, Codex, Cursor and Gemini CLI work like a careful senior engineer.
 - [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first multi-agent orchestration for Claude Code.
 - [multica](https://github.com/multica-ai/multica) - Shared team workspace for multiple coding agents.
 - [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Plan, run and supervise fleets of agents from task to merged PR.
@@ -87,6 +88,7 @@ Help agents understand large codebases without wasting tokens.
 - [coderag](https://github.com/karthikrshet/coderag) - Codebase RAG with AST parsing, hybrid search and file-and-line citations.
 - [claude-mem](https://github.com/thedotmack/claude-mem) - Persistent context across agent sessions.
 - [headroom](https://github.com/headroomlabs-ai/headroom) - Compresses tool outputs and logs before they reach the model.
+- [tokray](https://github.com/karthikrshet/tokray) - X-ray for coding agents that finds wasted tokens and prompt-cache misses and tracks savings.
 - [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents.
 
 **[Back to top](#contents)**
@@ -112,6 +114,7 @@ Help agents understand large codebases without wasting tokens.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Can models resolve real GitHub issues?
 - [Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) - Turns repositories into verifiable environments for coding agents.
 - [SanityHarness](https://github.com/lemon07r/SanityHarness) - Lightweight harness to evaluate any coding agent.
+- [agent-reliability](https://github.com/karthikrshet/agent-reliability) - Stateful evals, fault injection and CI gates for tool-using agents.
 
 **[Back to top](#contents)**
 
