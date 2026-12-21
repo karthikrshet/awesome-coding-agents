@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**57 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**58 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -95,6 +95,7 @@ Help agents understand large codebases without wasting tokens.
 - [headroom](https://github.com/headroomlabs-ai/headroom) - Compresses tool outputs and logs before they reach the model.
 - [tokray](https://github.com/karthikrshet/tokray) - X-ray for coding agents that finds wasted tokens and prompt-cache misses and tracks savings.
 - [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents.
+- [SocratiCode](https://github.com/giancarloerra/SocratiCode) - Codebase intelligence for very large repos with hybrid search and dependency graphs.
 
 **[Back to top](#contents)**
 
