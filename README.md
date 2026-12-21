@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**59 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**60 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -129,6 +129,7 @@ Help agents understand large codebases without wasting tokens.
 
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Build a nano Claude Code-style harness from scratch.
 - [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - Practices for agentic engineering.
+- [claude-howto](https://github.com/luongnv89/claude-howto) - Visual, example-driven guide to Claude Code.
 
 **[Back to top](#contents)**
 
