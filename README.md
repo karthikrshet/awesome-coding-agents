@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**56 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**57 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -78,6 +78,7 @@ Layers that add agents, skills, hooks and workflows on top of a coding agent.
 - [herdr](https://github.com/herdrdev/herdr) - Runtime for running and managing coding agents.
 - [agents](https://github.com/wshobson/agents) - Agents, skills and commands written once and adapted to many coding agents.
 - [cc-connect](https://github.com/chenhg5/cc-connect) - Bridges local coding agents to Slack, Telegram, Discord and other chat apps.
+- [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Use Codex from inside Claude Code to review code or delegate tasks.
 
 **[Back to top](#contents)**
 
