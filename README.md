@@ -6,7 +6,7 @@
 
 Coding agents have moved from autocomplete to tools that read a codebase, run tests and open pull requests on their own. This list collects the open-source agents and the tooling around them, from terminal agents to harnesses, context engines and the benchmarks used to compare them.
 
-**52 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**53 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -36,6 +36,7 @@ Coding agents have moved from autocomplete to tools that read a codebase, run te
 - [plandex](https://github.com/plandex-ai/plandex) - Coding agent designed for large projects and real tasks.
 - [pi](https://github.com/earendil-works/pi) - Agent toolkit with a coding agent CLI and unified LLM API.
 - [openinterpreter](https://github.com/openinterpreter/openinterpreter) - Coding agent for open models.
+- [oh-my-pi](https://github.com/can1357/oh-my-pi) - Coding agent with the IDE wired in.
 
 **[Back to top](#contents)**
 
