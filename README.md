@@ -79,6 +79,7 @@ Layers that add agents, skills, hooks and workflows on top of a coding agent.
 - [agents](https://github.com/wshobson/agents) - Agents, skills and commands written once and adapted to many coding agents.
 - [cc-connect](https://github.com/chenhg5/cc-connect) - Bridges local coding agents to Slack, Telegram, Discord and other chat apps.
 - [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Use Codex from inside Claude Code to review code or delegate tasks.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop workspace that coordinates local Claude Code, Codex and OpenCode sessions with a shared project plan.
 
 **[Back to top](#contents)**
 
